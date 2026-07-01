@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeGuard</string>
+
+    <string name="login_title">Welcome to SafeGuard</string>
+    <string name="login_subtitle">Sign in to protect your device from adult content</string>
+    <string name="btn_google_signin">Sign in with Google</string>
+
+    <string name="setup_password_title">Set App Lock Password</string>
+    <string name="setup_password_subtitle">This password will be needed to open the app and to uninstall it</string>
+    <string name="hint_new_password">New Password</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="btn_continue">Continue</string>
+
+    <string name="lock_title">Enter Password</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_unlock">Unlock</string>
+    <string name="error_wrong_password">Incorrect password</string>
+
+    <string name="permission_title">Permissions Required</string>
+    <string name="permission_subtitle">SafeGuard needs these permissions to actually block content on your device</string>
+    <string name="perm_accessibility_title">Accessibility Service</string>
+    <string name="perm_accessibility_desc">Required to detect and block adult sites inside Chrome</string>
+    <string name="perm_overlay_title">Display Over Other Apps</string>
+    <string name="perm_overlay_desc">Required to show the block screen over Chrome</string>
+    <string name="perm_admin_title">Device Admin</string>
+    <string name="perm_admin_desc">Required to prevent unauthorized uninstall</string>
+    <string name="perm_notification_title">Notifications</string>
+    <string name="perm_notification_desc">Required to keep protection running in background</string>
+    <string name="btn_allow">Allow</string>
+    <string name="btn_dont_allow">Don\'t Allow</string>
+    <string name="btn_finish_setup">Finish Setup</string>
+
+    <string name="home_blocker_title">Porn Blocker</string>
+    <string name="home_blocker_on">Protection is ON</string>
+    <string name="home_blocker_off">Protection is OFF</string>
+    <string name="home_uninstall_title">Prevent Uninstall</string>
+    <string name="home_uninstall_on">Uninstall Protection ON</string>
+    <string name="home_uninstall_off">Uninstall Protection OFF</string>
+    <string name="home_change_password">Change App Lock Password</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_theme">App Theme</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_logout">Logout</string>
+
+    <string name="block_title">Site Blocked</string>
+    <string name="block_message">This content is blocked to help you stay on track. You\'ve got this.</string>
+    <string name="btn_go_back">Go Back</string>
+
+    <string name="change_pw_current">Current Password</string>
+    <string name="change_pw_new">New Password</string>
+    <string name="change_pw_confirm">Confirm New Password</string>
+    <string name="btn_update_password">Update Password</string>
+</resources>

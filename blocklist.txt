@@ -1,0 +1,6 @@
+# One domain per line. Add domains you want blocked here.
+# You can paste in a public, regularly-updated adult-content hosts list
+# such as the Steven Black hosts project:
+# https://github.com/StevenBlack/hosts (choose the "fakenews-gambling-porn" or "porn" variant)
+# Example format (remove the # to activate a line):
+# example-domain.com
